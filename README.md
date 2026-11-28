@@ -224,4 +224,3 @@ Every new account is assigned the `user` role. The `/api/admin/users` route requ
 ![1](images/Screenshot%202026-11-25%20222742.png)
 ![2](images/Screenshot%202026-11-25%20222910.png)
 ![3](images/Screenshot%202026-11-25%20223336.png)
-![4](images/Screenshot%202026-11-25%20224138.png)
